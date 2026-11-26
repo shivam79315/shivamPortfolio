@@ -81,7 +81,7 @@ export const personalInfo = {
       period: "Jul 2026 - Present",
       dateTop: "Jul 2026",
       dateBottom: "- Present",
-      duration: "3+ Months",
+      duration: "6+ Months",
       current: true,
       techs: ["Python", "FastAPI", "Next.js", "React Native", "PostgreSQL", "DigitalOcean", "CI/CD"],
       summary: "Building a full-scale ERP platform covering finance, billing, construction operations, and business process management across multiple modules.",

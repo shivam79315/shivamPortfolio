@@ -46,7 +46,7 @@ const ExperienceCard = ({ item }) => {
   const remaining = item.techs.length - VISIBLE_TECHS;
 
   return (
-    <div className="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition-shadow hover:shadow-md md:p-7">
+    <div className="group rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md md:p-7">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="flex items-start gap-4">
           <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-blue-50">
@@ -88,9 +88,25 @@ const ExperienceCard = ({ item }) => {
               onClick={() => setExpanded((v) => !v)}
               aria-expanded={expanded}
               aria-label={expanded ? 'Show less' : 'Show more'}
-              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-blue-600 transition-colors hover:bg-blue-100"
+              className="
+                flex h-8 w-8 shrink-0 items-center justify-center
+                rounded-full
+                bg-blue-600 text-white
+                shadow-sm
+                transition-all duration-300 ease-out
+                hover:-translate-y-0.5
+                hover:bg-blue-700
+                hover:shadow-md hover:shadow-blue-300/50
+                active:scale-95
+              "
             >
-              <ChevronDown size={16} className={`transition-transform ${expanded ? 'rotate-180' : ''}`} />
+              <ChevronDown
+                size={19}
+                strokeWidth={3}
+                className={`transition-transform duration-300 ${
+                  expanded ? 'rotate-180' : ''
+                }`}
+              />
             </button>
           )}
         </div>

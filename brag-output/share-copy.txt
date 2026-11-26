@@ -1,0 +1,1 @@
+Rebuilt my portfolio around a 3D workspace hero — built with React Three Fiber, GSAP, and a stack that ships production ERPs. Take a look: github.com/shivam79315
